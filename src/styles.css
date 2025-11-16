@@ -1,0 +1,14 @@
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.star {
+  display: flex;
+}
+.image {
+}
+.star img {
+  width: 20px;
+  cursor: pointer;
+}
